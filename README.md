@@ -1,16 +1,33 @@
-## Hi there 👋
+```
+hansbit@github:~$ whoami
+```
 
-<!--
-**hansbit/hansbit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```
+┌─[ hansbit ]────────────────────────────────┐
+│                                            │
+│   role        professional repo watcher    │
+│   location    somewhere in the Issues      │
+│   shell       a bash full of doubts        │
+│   commits     few, but honest              │
+│   stars       collected, never earned      │
+│                                            │
+└────────────────────────────────────────────┘
+```
 
-Here are some ideas to get you started:
+Not a developer. Just a tourist with good taste in repositories.
+I read way more code than I write — and honestly, that's the fun part.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="280" />
+</p>
+
+```
+hansbit@github:~$ ls ./currently
+watching/    cool projects I'll definitely never contribute to
+learning/    things I pretend to understand
+scripts/     three lines of code that somehow run
+```
+
+<p align="center">
+  <sub>it works on my machine &nbsp; ¯\_(ツ)_/¯</sub>
+</p>
